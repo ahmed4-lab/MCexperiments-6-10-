@@ -1,0 +1,16 @@
+Aim
+To use RadioButton and RadioGroup in an Android app to allow the user to select only one option from a group of multiple choices.
+
+Algorithm
+1: Start
+2: Open Android Studio and create a new project
+3: Open activity_main.xml file
+4: Add a RadioGroup in the layout
+5: Add multiple RadioButtons inside the RadioGroup
+6: Assign unique IDs to each RadioButton
+7: Open MainActivity.java / .kt file
+8: Initialize RadioGroup using findViewById()
+9: Set OnCheckedChangeListener for RadioGroup
+10: Detect which RadioButton is selected
+11: Perform action (e.g., display selected option using Toast)
+12: Stop
