@@ -1,0 +1,80 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:background="@drawable/bg_dialog"
+    android:padding="28dp">
+
+    <!-- Header row -->
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:orientation="horizontal" android:gravity="center_vertical"
+        android:layout_marginBottom="6dp">
+        <TextView android:layout_width="0dp" android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:text="Request Collaboration"
+            android:textColor="@color/ink" android:textSize="20sp" android:textStyle="bold"/>
+        <TextView android:id="@+id/tvCloseCollab"
+            android:layout_width="32dp" android:layout_height="32dp"
+            android:gravity="center" android:text="✕"
+            android:textColor="@color/ink3" android:textSize="16sp"
+            android:background="@drawable/bg_stat_box"/>
+    </LinearLayout>
+
+    <TextView android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:text="Send a brief to start the conversation — no awkward cold DMs."
+        android:textColor="@color/ink3" android:textSize="13sp"
+        android:lineSpacingMultiplier="1.4"
+        android:layout_marginBottom="22dp"/>
+
+    <!-- Campaign type -->
+    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+        android:text="CAMPAIGN TYPE" android:textColor="@color/ink2"
+        android:textSize="11sp" android:textStyle="bold" android:letterSpacing="0.08"
+        android:layout_marginBottom="6dp"/>
+    <Spinner android:id="@+id/spinnerCampaignType"
+        android:layout_width="match_parent" android:layout_height="48dp"
+        android:background="@drawable/bg_card"
+        android:paddingStart="14dp"
+        android:layout_marginBottom="16dp"/>
+
+    <!-- Budget -->
+    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+        android:text="YOUR BUDGET (₹)" android:textColor="@color/ink2"
+        android:textSize="11sp" android:textStyle="bold" android:letterSpacing="0.08"
+        android:layout_marginBottom="6dp"/>
+    <EditText android:id="@+id/etCollabBudget"
+        android:layout_width="match_parent" android:layout_height="48dp"
+        android:background="@drawable/bg_card"
+        android:hint="e.g. 25000" android:textColorHint="@color/ink3"
+        android:textColor="@color/ink" android:textSize="14sp"
+        android:paddingStart="14dp" android:paddingEnd="14dp"
+        android:inputType="number"
+        android:layout_marginBottom="16dp"/>
+
+    <!-- Message -->
+    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+        android:text="MESSAGE" android:textColor="@color/ink2"
+        android:textSize="11sp" android:textStyle="bold" android:letterSpacing="0.08"
+        android:layout_marginBottom="6dp"/>
+    <EditText android:id="@+id/etCollabMessage"
+        android:layout_width="match_parent" android:layout_height="100dp"
+        android:background="@drawable/bg_card"
+        android:hint="Hi! Here's what I'm looking for in this collaboration…"
+        android:textColorHint="@color/ink3"
+        android:textColor="@color/ink" android:textSize="14sp"
+        android:paddingStart="14dp" android:paddingEnd="14dp"
+        android:paddingTop="12dp"
+        android:inputType="textMultiLine" android:gravity="top"
+        android:layout_marginBottom="22dp"/>
+
+    <com.google.android.material.button.MaterialButton
+        android:id="@+id/btnSendCollab"
+        style="@style/Btn.Primary"
+        android:layout_width="match_parent"
+        android:layout_height="52dp"
+        android:text="Send Request →"
+        app:cornerRadius="16dp"/>
+
+</LinearLayout>

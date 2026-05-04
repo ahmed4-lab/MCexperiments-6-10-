@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Primary Brand -->
+    <color name="accent">#0057FF</color>
+    <color name="accent_dark">#0043CC</color>
+    <color name="accent_soft">#E6EDFF</color>
+
+    <!-- Backgrounds -->
+    <color name="bg_white">#FFFFFF</color>
+    <color name="bg_off">#F7F7FB</color>
+    <color name="bg_off2">#EFEFF6</color>
+
+    <!-- Text -->
+    <color name="ink">#0C0C14</color>
+    <color name="ink2">#3D3D52</color>
+    <color name="ink3">#8888AA</color>
+
+    <!-- Borders -->
+    <color name="border">#E2E2EC</color>
+    <color name="border2">#C8C8D8</color>
+
+    <!-- Status -->
+    <color name="green">#00B67A</color>
+    <color name="green_soft">#E6F9F2</color>
+    <color name="amber">#F5A623</color>
+    <color name="amber_soft">#FFF8E7</color>
+    <color name="rose">#FF3366</color>
+    <color name="rose_soft">#FFF0F4</color>
+
+    <!-- Avatar palette -->
+    <color name="av0">#0057FF</color>
+    <color name="av1">#FF3366</color>
+    <color name="av2">#00B67A</color>
+    <color name="av3">#F5A623</color>
+    <color name="av4">#7C3AED</color>
+    <color name="av5">#06B6D4</color>
+    <color name="av6">#EC4899</color>
+    <color name="av7">#10B981</color>
+    <color name="av8">#F97316</color>
+    <color name="av9">#8B5CF6</color>
+    <color name="av10">#EF4444</color>
+    <color name="av11">#0891B2</color>
+
+    <!-- Gradient start/end for hero -->
+    <color name="hero_start">#05050F</color>
+    <color name="hero_end">#1A1A3E</color>
+
+    <color name="white">#FFFFFF</color>
+    <color name="transparent">#00000000</color>
+</resources>

@@ -1,0 +1,380 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/bg_accent_gradient">
+
+    <!-- Step dots top -->
+    <LinearLayout
+        android:id="@+id/llStepDots"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_centerHorizontal="true"
+        android:layout_marginTop="40dp"
+        android:gravity="center_vertical"
+        android:orientation="horizontal"
+        android:padding="8dp">
+
+        <View android:id="@+id/dot0"
+            android:layout_width="24dp" android:layout_height="6dp"
+            android:layout_marginEnd="6dp"
+            android:background="#FFFFFF"
+            android:backgroundTint="#FFFFFF"/>
+        <View android:id="@+id/dot1"
+            android:layout_width="6dp" android:layout_height="6dp"
+            android:layout_marginEnd="6dp"
+            android:background="#44FFFFFF"
+            android:backgroundTint="#44FFFFFF"/>
+        <View android:id="@+id/dot2"
+            android:layout_width="6dp" android:layout_height="6dp"
+            android:layout_marginEnd="6dp"
+            android:background="#44FFFFFF"
+            android:backgroundTint="#44FFFFFF"/>
+        <View android:id="@+id/dot3"
+            android:layout_width="6dp" android:layout_height="6dp"
+            android:background="#44FFFFFF"
+            android:backgroundTint="#44FFFFFF"/>
+    </LinearLayout>
+
+    <!-- Card container -->
+    <androidx.cardview.widget.CardView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_centerInParent="true"
+        android:layout_marginStart="24dp"
+        android:layout_marginEnd="24dp"
+        android:elevation="0dp"
+        android:background="@android:color/transparent">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:background="#0AFFFFFF"
+            android:orientation="vertical"
+            android:padding="32dp">
+
+            <!-- Wordmark -->
+            <TextView
+                android:id="@+id/tvWordmark"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="32dp"
+                android:text="● InstaBusiness"
+                android:textColor="#FFFFFF"
+                android:textSize="18sp"
+                android:textStyle="bold" />
+
+            <!-- STEP 0: Business Type -->
+            <LinearLayout
+                android:id="@+id/stepPanel0"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:visibility="visible">
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="STEP 1 OF 4"
+                    android:textColor="#66AAAACC"
+                    android:textSize="10sp"
+                    android:letterSpacing="0.1"
+                    android:layout_marginBottom="8dp"/>
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="What describes\nyour business?"
+                    android:textColor="#FFFFFF"
+                    android:textSize="26sp"
+                    android:textStyle="bold"
+                    android:lineSpacingMultiplier="1.15"
+                    android:layout_marginBottom="8dp"/>
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="We'll personalise your experience."
+                    android:textColor="#88AAAACC"
+                    android:textSize="13sp"
+                    android:layout_marginBottom="20dp"/>
+
+                <GridLayout
+                    android:id="@+id/gridBizTypes"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:columnCount="2"
+                    android:rowCount="4"
+                    android:layout_marginBottom="20dp"/>
+
+                <com.google.android.material.button.MaterialButton
+                    android:id="@+id/btnStep0Next"
+                    style="@style/Btn.Primary"
+                    android:layout_width="match_parent"
+                    android:layout_height="52dp"
+                    android:text="Continue →"
+                    android:layout_marginTop="8dp"/>
+
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="16dp"
+                    android:gravity="center"
+                    android:textColor="#55AAAACC"
+                    android:textSize="12sp">
+                    <![CDATA[Already have an account? <font color="#99CCCCDD"><u>Sign in</u></font>]]>
+                </TextView>
+
+            </LinearLayout>
+
+            <!-- STEP 1: Brand Info -->
+            <LinearLayout
+                android:id="@+id/stepPanel1"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:visibility="gone">
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="STEP 2 OF 4"
+                    android:textColor="#66AAAACC"
+                    android:textSize="10sp"
+                    android:letterSpacing="0.1"
+                    android:layout_marginBottom="8dp"/>
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Tell us about\nyour brand."
+                    android:textColor="#FFFFFF"
+                    android:textSize="26sp"
+                    android:textStyle="bold"
+                    android:lineSpacingMultiplier="1.15"
+                    android:layout_marginBottom="8dp"/>
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Just the basics — edit later."
+                    android:textColor="#88AAAACC"
+                    android:textSize="13sp"
+                    android:layout_marginBottom="20dp"/>
+
+                <EditText
+                    android:id="@+id/etBrandName"
+                    android:layout_width="match_parent"
+                    android:layout_height="52dp"
+                    android:background="@drawable/bg_input_dark"
+                    android:hint="Brand name"
+                    android:textColorHint="#55AAAACC"
+                    android:textColor="#FFFFFF"
+                    android:paddingStart="16dp"
+                    android:paddingEnd="16dp"
+                    android:inputType="text"
+                    android:layout_marginBottom="12dp"/>
+
+                <EditText
+                    android:id="@+id/etBrandCity"
+                    android:layout_width="match_parent"
+                    android:layout_height="52dp"
+                    android:background="@drawable/bg_input_dark"
+                    android:hint="City (e.g. Bangalore)"
+                    android:textColorHint="#55AAAACC"
+                    android:textColor="#FFFFFF"
+                    android:paddingStart="16dp"
+                    android:paddingEnd="16dp"
+                    android:inputType="text"
+                    android:layout_marginBottom="12dp"/>
+
+                <EditText
+                    android:id="@+id/etBrandBudget"
+                    android:layout_width="match_parent"
+                    android:layout_height="52dp"
+                    android:background="@drawable/bg_input_dark"
+                    android:hint="Monthly influencer budget (₹)"
+                    android:textColorHint="#55AAAACC"
+                    android:textColor="#FFFFFF"
+                    android:paddingStart="16dp"
+                    android:paddingEnd="16dp"
+                    android:inputType="numberDecimal"
+                    android:layout_marginBottom="20dp"/>
+
+                <com.google.android.material.button.MaterialButton
+                    android:id="@+id/btnStep1Next"
+                    style="@style/Btn.Primary"
+                    android:layout_width="match_parent"
+                    android:layout_height="52dp"
+                    android:text="Continue →"/>
+
+                <com.google.android.material.button.MaterialButton
+                    android:id="@+id/btnStep1Back"
+                    style="@style/Btn.Ghost"
+                    android:layout_width="match_parent"
+                    android:layout_height="48dp"
+                    android:text="← Back"
+                    android:textColor="#66AAAACC"
+                    android:layout_marginTop="8dp"/>
+
+            </LinearLayout>
+
+            <!-- STEP 2: Account -->
+            <LinearLayout
+                android:id="@+id/stepPanel2"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:visibility="gone">
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="STEP 3 OF 4"
+                    android:textColor="#66AAAACC"
+                    android:textSize="10sp"
+                    android:letterSpacing="0.1"
+                    android:layout_marginBottom="8dp"/>
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Create your\naccount."
+                    android:textColor="#FFFFFF"
+                    android:textSize="26sp"
+                    android:textStyle="bold"
+                    android:lineSpacingMultiplier="1.15"
+                    android:layout_marginBottom="8dp"/>
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="You're almost in."
+                    android:textColor="#88AAAACC"
+                    android:textSize="13sp"
+                    android:layout_marginBottom="20dp"/>
+
+                <EditText
+                    android:id="@+id/etEmail"
+                    android:layout_width="match_parent"
+                    android:layout_height="52dp"
+                    android:background="@drawable/bg_input_dark"
+                    android:hint="Work email"
+                    android:textColorHint="#55AAAACC"
+                    android:textColor="#FFFFFF"
+                    android:paddingStart="16dp"
+                    android:paddingEnd="16dp"
+                    android:inputType="textEmailAddress"
+                    android:layout_marginBottom="12dp"/>
+
+                <EditText
+                    android:id="@+id/etPassword"
+                    android:layout_width="match_parent"
+                    android:layout_height="52dp"
+                    android:background="@drawable/bg_input_dark"
+                    android:hint="Create a password"
+                    android:textColorHint="#55AAAACC"
+                    android:textColor="#FFFFFF"
+                    android:paddingStart="16dp"
+                    android:paddingEnd="16dp"
+                    android:inputType="textPassword"
+                    android:layout_marginBottom="20dp"/>
+
+                <com.google.android.material.button.MaterialButton
+                    android:id="@+id/btnStep2Next"
+                    style="@style/Btn.Primary"
+                    android:layout_width="match_parent"
+                    android:layout_height="52dp"
+                    android:text="Create account →"/>
+
+                <com.google.android.material.button.MaterialButton
+                    android:id="@+id/btnStep2Back"
+                    style="@style/Btn.Ghost"
+                    android:layout_width="match_parent"
+                    android:layout_height="48dp"
+                    android:text="← Back"
+                    android:textColor="#66AAAACC"
+                    android:layout_marginTop="8dp"/>
+
+            </LinearLayout>
+
+            <!-- STEP 3: Campaign Goal -->
+            <LinearLayout
+                android:id="@+id/stepPanel3"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:visibility="gone">
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="STEP 4 OF 4"
+                    android:textColor="#66AAAACC"
+                    android:textSize="10sp"
+                    android:letterSpacing="0.1"
+                    android:layout_marginBottom="8dp"/>
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="What's your\ncampaign goal?"
+                    android:textColor="#FFFFFF"
+                    android:textSize="26sp"
+                    android:textStyle="bold"
+                    android:lineSpacingMultiplier="1.15"
+                    android:layout_marginBottom="8dp"/>
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Shapes which creators we surface."
+                    android:textColor="#88AAAACC"
+                    android:textSize="13sp"
+                    android:layout_marginBottom="20dp"/>
+
+                <GridLayout
+                    android:id="@+id/gridGoals"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:columnCount="2"
+                    android:rowCount="3"
+                    android:layout_marginBottom="20dp"/>
+
+                <com.google.android.material.button.MaterialButton
+                    android:id="@+id/btnStep3Finish"
+                    style="@style/Btn.Primary"
+                    android:layout_width="match_parent"
+                    android:layout_height="52dp"
+                    android:text="Enter InstaBusiness →"/>
+
+                <com.google.android.material.button.MaterialButton
+                    android:id="@+id/btnStep3Back"
+                    style="@style/Btn.Ghost"
+                    android:layout_width="match_parent"
+                    android:layout_height="48dp"
+                    android:text="← Back"
+                    android:textColor="#66AAAACC"
+                    android:layout_marginTop="8dp"/>
+
+            </LinearLayout>
+
+        </LinearLayout>
+    </androidx.cardview.widget.CardView>
+
+    <!-- Progress bar bottom -->
+    <View
+        android:id="@+id/progressTrack"
+        android:layout_width="match_parent"
+        android:layout_height="3dp"
+        android:layout_alignParentBottom="true"
+        android:background="@drawable/bg_progress_track"/>
+
+    <View
+        android:id="@+id/progressFill"
+        android:layout_width="0dp"
+        android:layout_height="3dp"
+        android:layout_alignParentBottom="true"
+        android:background="@color/accent"/>
+
+</RelativeLayout>

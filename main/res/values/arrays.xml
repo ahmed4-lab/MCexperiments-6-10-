@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="domains">
+        <item>All Domains</item>
+        <item>Food</item>
+        <item>Fitness</item>
+        <item>Tech</item>
+        <item>Fashion</item>
+        <item>Gaming</item>
+        <item>Travel</item>
+        <item>Beauty</item>
+    </string-array>
+
+    <string-array name="locations">
+        <item>All India</item>
+        <item>Bangalore</item>
+        <item>Mumbai</item>
+        <item>Delhi</item>
+        <item>Hyderabad</item>
+        <item>Pune</item>
+        <item>Chennai</item>
+        <item>Kolkata</item>
+    </string-array>
+
+    <string-array name="sort_options">
+        <item>Best Match</item>
+        <item>Price: Low → High</item>
+        <item>Price: High → Low</item>
+        <item>Followers: High → Low</item>
+        <item>Engagement: High → Low</item>
+    </string-array>
+
+    <string-array name="campaign_types">
+        <item>Product Launch</item>
+        <item>Store Visit</item>
+        <item>App Promotion</item>
+        <item>Brand Awareness</item>
+        <item>Content Creation</item>
+        <item>Sales &amp; Revenue</item>
+    </string-array>
+</resources>

@@ -1,0 +1,261 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="@color/bg_white">
+
+    <!-- TopNav -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="62dp"
+        android:orientation="horizontal"
+        android:gravity="center_vertical"
+        android:paddingStart="20dp"
+        android:paddingEnd="20dp"
+        android:background="@color/bg_white"
+        android:elevation="2dp">
+
+        <ImageButton
+            android:id="@+id/btnBack"
+            android:layout_width="36dp"
+            android:layout_height="36dp"
+            android:background="@color/bg_off"
+            android:src="@android:drawable/ic_menu_revert"
+            android:padding="8dp"
+            android:contentDescription="Back"
+            android:layout_marginEnd="12dp"/>
+
+        <TextView
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:text="InstaBusiness"
+            android:textColor="@color/ink"
+            android:textSize="18sp"
+            android:textStyle="bold"/>
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btnNavInbox"
+            style="@style/Widget.MaterialComponents.Button.OutlinedButton"
+            android:layout_width="wrap_content"
+            android:layout_height="36dp"
+            android:text="Inbox"
+            android:textSize="13sp"
+            app:cornerRadius="10dp"
+            app:strokeColor="@color/border2"
+            android:textColor="@color/ink2"/>
+
+    </LinearLayout>
+
+    <!-- Filter strip -->
+    <HorizontalScrollView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:scrollbars="none"
+        android:background="@color/bg_off"
+        android:padding="12dp"
+        android:elevation="1dp">
+
+        <LinearLayout
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:gravity="center_vertical">
+
+            <Spinner
+                android:id="@+id/spinnerDomain"
+                android:layout_width="130dp"
+                android:layout_height="40dp"
+                android:background="@drawable/bg_card"
+                android:paddingStart="10dp"
+                android:layout_marginEnd="8dp"/>
+
+            <Spinner
+                android:id="@+id/spinnerLocation"
+                android:layout_width="120dp"
+                android:layout_height="40dp"
+                android:background="@drawable/bg_card"
+                android:paddingStart="10dp"
+                android:layout_marginEnd="8dp"/>
+
+            <EditText
+                android:id="@+id/etBudgetFilter"
+                android:layout_width="110dp"
+                android:layout_height="40dp"
+                android:background="@drawable/bg_card"
+                android:hint="Max ₹"
+                android:textColorHint="@color/ink3"
+                android:textColor="@color/ink"
+                android:textSize="13sp"
+                android:paddingStart="10dp"
+                android:inputType="number"
+                android:layout_marginEnd="8dp"/>
+
+            <EditText
+                android:id="@+id/etMinFollowers"
+                android:layout_width="120dp"
+                android:layout_height="40dp"
+                android:background="@drawable/bg_card"
+                android:hint="Min followers"
+                android:textColorHint="@color/ink3"
+                android:textColor="@color/ink"
+                android:textSize="13sp"
+                android:paddingStart="10dp"
+                android:inputType="number"
+                android:layout_marginEnd="8dp"/>
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/btnApplyFilter"
+                style="@style/Btn.Primary"
+                android:layout_width="wrap_content"
+                android:layout_height="40dp"
+                android:text="Apply"
+                android:textSize="13sp"
+                android:layout_marginEnd="6dp"
+                app:cornerRadius="12dp"/>
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/btnClearFilter"
+                style="@style/Widget.MaterialComponents.Button.OutlinedButton"
+                android:layout_width="wrap_content"
+                android:layout_height="40dp"
+                android:text="Clear"
+                android:textSize="13sp"
+                app:cornerRadius="12dp"
+                app:strokeColor="@color/border2"
+                android:textColor="@color/ink3"/>
+
+        </LinearLayout>
+    </HorizontalScrollView>
+
+    <!-- Results count + sort -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:gravity="center_vertical"
+        android:paddingStart="16dp"
+        android:paddingEnd="16dp"
+        android:paddingTop="12dp"
+        android:paddingBottom="8dp">
+
+        <TextView
+            android:id="@+id/tvResultCount"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:text="Showing 0 creators"
+            android:textColor="@color/ink3"
+            android:textSize="13sp"/>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Sort: "
+            android:textColor="@color/ink3"
+            android:textSize="13sp"/>
+
+        <Spinner
+            android:id="@+id/spinnerSort"
+            android:layout_width="160dp"
+            android:layout_height="36dp"
+            android:background="@drawable/bg_card"
+            android:paddingStart="8dp"/>
+
+    </LinearLayout>
+
+    <!-- Insight banners -->
+    <HorizontalScrollView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:scrollbars="none"
+        android:paddingStart="16dp"
+        android:paddingEnd="16dp"
+        android:paddingBottom="8dp">
+
+        <LinearLayout
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal">
+
+            <TextView
+                android:layout_width="wrap_content" android:layout_height="32dp"
+                android:text="🔥 Top picks" android:textColor="#C0392B"
+                android:background="@drawable/bg_pill_rose"
+                android:gravity="center" android:paddingStart="12dp" android:paddingEnd="12dp"
+                android:textSize="12sp" android:textStyle="bold"
+                android:layout_marginEnd="8dp"/>
+
+            <TextView
+                android:layout_width="wrap_content" android:layout_height="32dp"
+                android:text="⭐ High engagement" android:textColor="#92400E"
+                android:background="@drawable/bg_pill_amber"
+                android:gravity="center" android:paddingStart="12dp" android:paddingEnd="12dp"
+                android:textSize="12sp" android:textStyle="bold"
+                android:layout_marginEnd="8dp"/>
+
+            <TextView
+                android:layout_width="wrap_content" android:layout_height="32dp"
+                android:text="💰 In your budget" android:textColor="#065F46"
+                android:background="@drawable/bg_pill_green"
+                android:gravity="center" android:paddingStart="12dp" android:paddingEnd="12dp"
+                android:textSize="12sp" android:textStyle="bold"
+                android:layout_marginEnd="8dp"/>
+
+            <TextView
+                android:layout_width="wrap_content" android:layout_height="32dp"
+                android:text="✔ Verified" android:textColor="@color/accent"
+                android:background="@drawable/bg_pill_accent"
+                android:gravity="center" android:paddingStart="12dp" android:paddingEnd="12dp"
+                android:textSize="12sp" android:textStyle="bold"/>
+
+        </LinearLayout>
+    </HorizontalScrollView>
+
+    <!-- RecyclerView -->
+    <androidx.recyclerview.widget.RecyclerView
+        android:id="@+id/rvInfluencers"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:padding="12dp"
+        android:clipToPadding="false"/>
+
+    <!-- Empty state -->
+    <LinearLayout
+        android:id="@+id/llEmpty"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:orientation="vertical"
+        android:gravity="center"
+        android:visibility="gone">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="🔍"
+            android:textSize="48sp"/>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="No creators found"
+            android:textColor="@color/ink"
+            android:textSize="20sp"
+            android:textStyle="bold"
+            android:layout_marginTop="12dp"/>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Try adjusting your filters or search terms."
+            android:textColor="@color/ink3"
+            android:textSize="14sp"
+            android:layout_marginTop="8dp"/>
+
+    </LinearLayout>
+
+</LinearLayout>

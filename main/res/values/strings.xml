@@ -1,0 +1,19 @@
+<resources>
+    <string name="app_name">InstaBusiness</string>
+    <string name="step_1_of_4">Step 1 of 4</string>
+    <string name="step_2_of_4">Step 2 of 4</string>
+    <string name="step_3_of_4">Step 3 of 4</string>
+    <string name="step_4_of_4">Step 4 of 4</string>
+    <string name="continue_btn">Continue</string>
+    <string name="back_btn">Back</string>
+    <string name="search_hint">Search by niche, vibe, or tag…</string>
+    <string name="all_india">All India</string>
+    <string name="apply_filters">Apply Filters</string>
+    <string name="clear_filters">Clear</string>
+    <string name="request_collab">Request Collaboration</string>
+    <string name="send_message">Send</string>
+    <string name="no_results">No creators found.\nTry adjusting your filters.</string>
+    <string name="followers">Followers</string>
+    <string name="engagement">Engagement</string>
+    <string name="deals_done">Deals Done</string>
+</resources>
